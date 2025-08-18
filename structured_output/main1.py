@@ -13,7 +13,7 @@ if not os.environ.get('GOOGLE_API_KEY'):
     os.environ['GOOGLE_API_KEY'] = os.getenv('GEMINI_API_KEY')
 
 
-llm = init_chat_model(model='gemini-2.5-flash', model_provider='google_genai', configurable_fields={"api_key": os.getenv('GEMINI_API_KEY')})
+llm = init_chat_model(model='gemini-2.5-flash', model_provider='google_genai')
 
 
 class Joke(BaseModel):

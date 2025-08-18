@@ -23,7 +23,7 @@ class Joke(TypedDict):
     rating: Annotated[Optional[int], None, "How funny is the joke from 1 to 10"]
 
 
-llm = init_chat_model(model='gemini-2.5-flash', model_provider='google_genai', configurable_fields={"api_key": os.getenv('GEMINI_API_KEY')})
+llm = init_chat_model(model='gemini-2.5-flash', model_provider='google_genai')
 
 structured_llm = llm.with_structured_output(Joke)
 
